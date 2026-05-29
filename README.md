@@ -1,13 +1,23 @@
 # Dynatrace Account Analysis Engine
-## Getting Started Guide
 
-**What this is:** A research and conversation-prep toolkit that turns public intelligence about any prospect or customer into a prioritized list of Dynatrace opportunities — in one conversation with Claude.
+> A research and conversation-prep toolkit that turns public intelligence about any prospect or customer into a prioritized list of Dynatrace opportunities — in one conversation with Claude.
 
 **Who it's for:** AEs and SEs preparing for a first call, a QBR, or an expansion conversation.
 
 **What it produces:** A Top 5 Opportunity brief for the account team, with evidence, talking points, personas, and a ready-to-use conversation opener — specific to that company.
 
----
+## Table of Contents
+
+- [What's in This Folder](#whats-in-this-folder)
+- [Setup](#setup)
+- [Running Your First Analysis](#running-your-first-analysis)
+- [Saving Your Results](#saving-your-results)
+- [Monthly Refresh](#monthly-refresh)
+- [Return Visit — Change Detection](#return-visit--change-detection)
+- [Add-Ons](#add-ons--customize-the-analysis)
+- [Claude Code vs M365 Copilot](#claude-code-vs-m365-copilot)
+- [Tips for Best Results](#tips-for-best-results)
+- [Folder Structure Reference](#folder-structure-reference)
 
 ## What's in This Folder
 
@@ -24,8 +34,6 @@
 | `populate-account-plan.py` | Python script (Claude Code path). Reads `memory/*-account-plan.json` files and writes each account into the spreadsheet with delta detection. |
 | `Briefings/` | Finished briefing documents from past analyses. Use these as examples of what the output looks like. |
 | `memory/` | Account snapshots. When you run an analysis, save the output JSON here. On the next run, the system automatically detects what has changed. |
-
----
 
 ## Setup
 
@@ -46,8 +54,6 @@ See **[COPILOT-SETUP.md](COPILOT-SETUP.md)** for the full setup guide. Summary:
 
 No SharePoint, no Power Automate, no Python required.
 
----
-
 ## Running Your First Analysis
 
 ### The Easy Button — Claude Code
@@ -59,6 +65,7 @@ No SharePoint, no Power Automate, no Python required.
 4. Paste into a new Claude conversation and send
 5. Claude will work through all 10 research and analysis steps and deliver your **Top 5 Opportunities** and account plan JSON at the end
 
+> [!NOTE]
 > The full analysis takes 5–10 minutes. Don't interrupt mid-run — Claude is building context across all 10 steps.
 
 ### The Easy Button — M365 Copilot
@@ -73,8 +80,6 @@ No SharePoint, no Power Automate, no Python required.
 
 If you prefer to review and adjust between steps, use `dynatrace-company-analysis-prompts.md`. Run all 8 prompts in the **same conversation** — context compounds across steps, and starting a new chat means starting over.
 
----
-
 ## Saving Your Results
 
 ### Save the Account Snapshot (for change detection)
@@ -84,6 +89,7 @@ At the end of the analysis, ask Claude:
 > *"Please produce a JSON snapshot of this analysis in the same format as a prior account snapshot, suitable for saving to memory/[company-slug]-snapshot.json. Include: account name, HQ, analysis date, company profile, observability stack, active job postings, named contacts, top 5 opportunities, watch list, SEC risk language, and sources used."*
 
 Save the output as a `.json` file in your `memory/` folder. Use a simple slug for the filename:
+
 - `publix-snapshot.json`
 - `hertz-snapshot.json`
 - `raymond-james-snapshot.json`
@@ -102,7 +108,7 @@ Save the JSON output as `memory/[company-slug]-account-plan.json` (e.g. `memory/
 
 **Step 3 — Run the script**
 
-```
+```bash
 python populate-account-plan.py
 ```
 
@@ -112,30 +118,6 @@ The script reads every `*-account-plan.json` file in `memory/`, finds or creates
 
 **Blue cells** in the template are written by the script (all 20 analysis columns). **Yellow cells** — SFDC Account, IAT, Executive Sponsor, Process, Renewal Date — come from Salesforce and stay blank for you to fill manually. **Green cells** (the "What Changed" column) are managed automatically by the script. See the **Legend** sheet in the template for the full column-by-column guide.
 
----
-
-### Monthly Refresh — How Versioning Works
-
-Run the same process every month (or whenever you want to refresh an account):
-
-1. Re-run the analysis for the account, generate a new JSON with Step 10 / Prompt 9
-2. Save it to `memory/[company-slug]-account-plan.json` (overwrite the previous file)
-3. Run `python populate-account-plan.py`
-
-On each refresh the script:
-- **Detects what changed** by comparing the new JSON against what's already in the Excel row
-- **Records the delta** in the "What Changed" column with a date header (e.g. `[2026-06-15 vs. 2026-05-19]`)
-- **Stacks entries** so the column builds a full history — most recent change at the top
-- **Archives the prior JSON** to `memory/archive/[slug]-account-plan-[date].json` before overwriting
-
-The "What Changed" column tracks:
-- New or removed contacts (IT, SRE, DevOps, App Owners, Executives)
-- Shifts in hyperscaler, partner, or ServiceNow status
-- Updates to any of the three Sales Play columns, Strategic Goals, Top Notes, or Incumbent/Whitespace
-- If nothing changed: records "No changes detected" with the date
-
----
-
 ### Save the Briefing
 
 Ask Claude to produce a briefing document for any of the focus areas:
@@ -144,16 +126,38 @@ Ask Claude to produce a briefing document for any of the focus areas:
 
 Save the output to your `Briefings/` folder.
 
----
+## Monthly Refresh
+
+Run the same process every month (or whenever you want to refresh an account):
+
+1. Re-run the analysis for the account, generate a new JSON with Step 10 / Prompt 9
+2. Save it to `memory/[company-slug]-account-plan.json` (overwrite the previous file)
+3. Run `python populate-account-plan.py`
+
+On each refresh the script:
+
+- **Detects what changed** by comparing the new JSON against what's already in the Excel row
+- **Records the delta** in the "What Changed" column with a date header (e.g. `[2026-06-15 vs. 2026-05-19]`)
+- **Stacks entries** so the column builds a full history — most recent change at the top
+- **Archives the prior JSON** to `memory/archive/[slug]-account-plan-[date].json` before overwriting
+
+The "What Changed" column tracks:
+
+- New or removed contacts (IT, SRE, DevOps, App Owners, Executives)
+- Shifts in hyperscaler, partner, or ServiceNow status
+- Updates to any of the three Sales Play columns, Strategic Goals, Top Notes, or Incumbent/Whitespace
+- If nothing changed: records "No changes detected" with the date
 
 ## Return Visit — Change Detection
 
 When you analyze an account you've looked at before, the system will automatically detect what has changed since your last analysis: new job postings, filled roles, new SEC disclosures, and priority shifts.
 
 ### In Claude Code
+
 The snapshot is picked up automatically if it exists in your `memory/` folder. Just run the easy-button prompt as normal.
 
 ### In Claude.ai (browser)
+
 Before sending the easy-button prompt, paste your prior snapshot into the conversation:
 
 > *"Here is the prior analysis snapshot for [COMPANY NAME]. Use this for change detection when you reach Step 9."*
@@ -161,24 +165,23 @@ Before sending the easy-button prompt, paste your prior snapshot into the conver
 
 Then paste the easy-button prompt and send both together.
 
----
-
 ## Add-Ons — Customize the Analysis
 
 Add any of these lines to the easy-button prompt before sending:
 
 **Existing Dynatrace customer:**
+
 > *"[COMPANY NAME] is an existing Dynatrace customer. Also identify their known use cases, any public case studies, and expansion whitespace."*
 
 **Competitive situation:**
+
 > *"[COMPANY NAME] appears to be running [Splunk / Datadog / New Relic]. Emphasize displacement talking points for that vendor."*
 
 **You have internal intel:**
+
 > *"Additional context from our team: [paste Salesforce notes, prior call notes, partner intel, etc.]"*
 
----
-
-## Claude Code vs M365 Copilot — Quick Comparison
+## Claude Code vs M365 Copilot
 
 | | Claude Code | M365 Copilot |
 |--|--|--|
@@ -190,8 +193,6 @@ Add any of these lines to the easy-button prompt before sending:
 | **Requires SharePoint** | No | No |
 
 Both paths write to the same Excel template and produce identical output.
-
----
 
 ## Tips for Best Results
 
@@ -205,11 +206,9 @@ Both paths write to the same Excel template and produce identical output.
 
 **Layer in what you know.** Public research finds what the company publishes. Add internal context from Salesforce, prior call notes, or partner conversations before running Step 7 (Conversation Prep) — that's where it has the most impact.
 
----
-
 ## Folder Structure Reference
 
-```
+```text
 YourFolderName/
 ├── README.md                                    ← You are here
 ├── easy-button-prompt.md                        ← Start here (Claude Code)
@@ -235,6 +234,4 @@ YourFolderName/
 
 ---
 
-*Dynatrace Sales Enablement | For internal use only*
-#   T R F _ O p p _ A n a l y s i s  
- 
+*Dynatrace Sales Enablement — For internal use only*
