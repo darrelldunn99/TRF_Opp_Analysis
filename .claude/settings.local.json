@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/darrell.dunn/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/563a1a65-f930-42bc-8b43-7f87419739e3/ad5ae2b0-c515-42b1-a790-038141f5fbdb/skills/xlsx/**)",
+      "Bash(python -c ' *)",
+      "Bash(pip install *)",
+      "Bash(python populate-account-plan.py)",
+      "Bash(python -c \"import os; [print\\(f\\) for f in os.listdir\\('memory/archive'\\)]\")",
+      "WebSearch",
+      "Bash(python -c \"import reportlab; print\\('reportlab OK', reportlab.Version\\)\")",
+      "Bash(python build-guide-pdf.py)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp"
+    ]
+  }
+}

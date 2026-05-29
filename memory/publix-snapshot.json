@@ -1,0 +1,249 @@
+{
+  "account": "Publix Super Markets",
+  "hq": "Lakeland, FL",
+  "analysis_date": "2026-05-19",
+  "analyst": "Darrell Dunn",
+  "dynatrace_customer": false,
+
+  "company_profile": {
+    "employees": "200,000+",
+    "tech_team_size": "2300+",
+    "stores": "1400+",
+    "states": 8,
+    "cloud_primary": "Azure",
+    "cloud_secondary": ["GCP"],
+    "data_centers": ["Atlanta, GA", "Lakeland, FL"],
+    "compliance_obligations": ["PCI-DSS", "HIPAA", "SOX", "GDPR", "CCPA"],
+    "sec_filing": "10-Q FY2026 Q1 (period ended 2026-03-28)",
+    "sec_cik": "0000081061"
+  },
+
+  "observability_stack": {
+    "metrics": ["Prometheus"],
+    "logs": ["Elasticsearch", "FluentD", "Kibana"],
+    "dashboards": ["Grafana"],
+    "cloud_native": ["Azure Monitor"],
+    "cicd": ["Azure DevOps", "GitHub"],
+    "iac": ["Terraform"],
+    "source": "Sr Kubernetes Engineer 2 job posting (2026-03-16)"
+  },
+
+  "active_job_postings": [
+    {
+      "title": "Sr Kubernetes Engineer 2",
+      "posted": "2026-03-16",
+      "location": "Lakeland, FL",
+      "status": "open",
+      "focus_area": "Cloud Observability",
+      "key_signal": "Requires Prometheus, Elasticsearch, FluentD, Kibana, Grafana in large-scale multi-tenant Kubernetes cluster"
+    },
+    {
+      "title": "Principal Kubernetes Engineer",
+      "posted": "2025-06-03",
+      "location": "Remote (FL/GA/AL/TN/SC/NC/VA/KY)",
+      "status": "open",
+      "focus_area": "Cloud Observability",
+      "key_signal": "6+ years Kubernetes in large-scale multi-tenant environments"
+    },
+    {
+      "title": "Cloud Architect – Platform Architecture",
+      "posted": "2026-03-30",
+      "location": "Lakeland, FL (Hybrid)",
+      "salary": "$135k–$202k",
+      "status": "open",
+      "focus_area": "Cloud Observability",
+      "key_signal": "Multi-region multi-cloud Azure-primary; owns cost optimization; 5+ years Azure required"
+    },
+    {
+      "title": "Sr DevOps Engineer – Enterprise Services",
+      "posted": "2026-03-24",
+      "location": "Lakeland, FL (Hybrid)",
+      "salary": "$114k–$172k",
+      "status": "open",
+      "focus_area": "Cloud Observability",
+      "key_signal": "Azure DevOps, GitHub, Terraform, Docker, Kubernetes CI/CD pipeline maturity"
+    },
+    {
+      "title": "AI Platform Architect",
+      "posted": "2026-02-05",
+      "location": "Lakeland, FL (Hybrid)",
+      "status": "open",
+      "focus_area": "AI Observability",
+      "key_signal": "RAG, Agentic Workflows, OpenAI/Microsoft/AWS/Google AI platforms; 1+ yr leading AI/ML platform"
+    },
+    {
+      "title": "Solution Architect – IT Modernization and AI",
+      "posted": "2026-01-30",
+      "location": "Lakeland, FL (Hybrid)",
+      "salary": "$132k–$198k",
+      "status": "open",
+      "focus_area": "AI Observability",
+      "key_signal": "2+ years GenAI and Agentic AI in production; Kubernetes, Azure DevOps required"
+    },
+    {
+      "title": "Senior Full Stack Engineer – Data & AI",
+      "posted": "2025-11-17",
+      "location": "Lakeland, FL (Hybrid)",
+      "status": "open",
+      "focus_area": "AI Observability",
+      "key_signal": "Data and AI Services team"
+    },
+    {
+      "title": "Sr Software Engineer – Accounting Automation and AI",
+      "posted": "2026",
+      "location": "Lakeland, FL (Hybrid)",
+      "salary": "$112k–$168k",
+      "status": "open",
+      "focus_area": "AI Observability",
+      "key_signal": "Newly formed team; AI for cognitive finance process automation; SOX-relevant use case"
+    },
+    {
+      "title": "Intermediate Software Engineer – Accounting Automation & AI",
+      "posted": "2026",
+      "location": "Lakeland, FL (Hybrid)",
+      "status": "open",
+      "focus_area": "AI Observability",
+      "key_signal": "Same newly formed Accounting Automation & AI team"
+    },
+    {
+      "title": "Lead Software Engineer – AI/ML Services",
+      "posted": "active",
+      "location": "Lakeland, FL",
+      "status": "open",
+      "focus_area": "AI Observability",
+      "key_signal": "Data and AI Services team; AI/ML in production"
+    },
+    {
+      "title": "Sr Software Engineer – Finance AI",
+      "posted": "active",
+      "location": "Lakeland, FL",
+      "status": "open",
+      "focus_area": "AI Observability",
+      "key_signal": "Finance AI in production"
+    },
+    {
+      "title": "Sr Cybersecurity Analyst 2 – Governance",
+      "posted": "2026-04-20",
+      "location": "Lakeland, FL (Hybrid)",
+      "salary": "$114k–$172k",
+      "status": "open",
+      "focus_area": "Logs Observability",
+      "key_signal": "Cybersecurity governance; PCI-DSS, HIPAA, SOX compliance investment"
+    },
+    {
+      "title": "Senior Cybersecurity Analyst 2 – Risk and Compliance",
+      "posted": "active",
+      "location": "Lakeland, FL",
+      "status": "open",
+      "focus_area": "Logs Observability",
+      "key_signal": "IT risk and compliance; active compliance program"
+    },
+    {
+      "title": "Compliance Investigations Manager – Data Protection/Cyber",
+      "posted": "active",
+      "location": "Lakeland, FL",
+      "status": "open",
+      "focus_area": "Logs Observability",
+      "key_signal": "PCI DSS, cloud security, HIPAA, SOX scope"
+    },
+    {
+      "title": "Data Center Engineer – Atlanta Data Center",
+      "posted": "active",
+      "location": "Atlanta, GA",
+      "status": "open",
+      "focus_area": "Cloud Observability",
+      "key_signal": "Confirms active hybrid on-premises + cloud environment"
+    }
+  ],
+
+  "named_contacts": [
+    {
+      "name": "Joshua Valley",
+      "title": "Senior Cybersecurity Analyst – IT Risk & Compliance",
+      "source": "LinkedIn",
+      "focus_area": "Logs Observability",
+      "notes": "Potential entry point for compliance log conversation"
+    }
+  ],
+
+  "top_5_opportunities": [
+    {
+      "rank": 1,
+      "focus_area": "Cloud Observability",
+      "priority": "Critical",
+      "title": "Kubernetes Platform Observability – EFK/Prometheus Displacement",
+      "summary": "Publix scaling multi-tenant Kubernetes on Azure; running Prometheus+EFK; hiring Cloud Architect and Principal K8s Engineer now. Direct tool displacement with GigaOm-validated Kubernetes story.",
+      "key_roles_to_engage": ["Cloud Architect – Platform Architecture", "Principal Kubernetes Engineer", "VP of Engineering"],
+      "opening_line": "You're hiring a Cloud Architect and a Principal Kubernetes Engineer at the same time — that tells me you're at an inflection point in your platform build."
+    },
+    {
+      "rank": 2,
+      "focus_area": "Logs Observability",
+      "priority": "Critical",
+      "title": "EFK Stack Replacement + PCI-DSS/HIPAA/SOX Audit Logging",
+      "summary": "EFK confirmed as production log stack; PCI-DSS across 1,400+ stores, HIPAA via pharmacy/virtual care, SOX as SEC registrant all require compliance-grade audit logging that open-source EFK cannot deliver.",
+      "key_roles_to_engage": ["CISO", "Compliance Investigations Manager", "Platform Engineering lead"],
+      "named_contact": "Joshua Valley – Sr Cybersecurity Analyst, IT Risk & Compliance",
+      "opening_line": "You're running Elasticsearch and FluentD for log management across a Kubernetes environment that also carries PCI-DSS and HIPAA compliance requirements — that's a difficult combination to maintain at scale."
+    },
+    {
+      "rank": 3,
+      "focus_area": "AI Observability",
+      "priority": "High",
+      "title": "Agentic AI Platform – Production Observability",
+      "summary": "AI Platform Architect and Solution Architect for IT Modernization and AI both actively open. Agentic workflows, RAG moving to production. No AI monitoring tool identified. Dynatrace AI Observability app covers exact ecosystems being evaluated (OpenAI, Google ADK, Bedrock).",
+      "key_roles_to_engage": ["AI Platform Architect (filling now)", "Solution Architect – IT Modernization and AI (filling now)", "CIO"],
+      "opening_line": "You're building a platform to run agentic AI in production — you're about to need a way to monitor what those agents are doing and what they're costing you."
+    },
+    {
+      "rank": 4,
+      "focus_area": "AI Observability",
+      "priority": "High",
+      "title": "Finance AI Governance and Audit Trails (Accounting Automation Team)",
+      "summary": "Newly formed Accounting Automation & AI team applying AI to SOX-regulated finance processes. No AI governance or audit trail tooling identified. Dynatrace AI governance views and Grail audit trails are directly applicable.",
+      "key_roles_to_engage": ["CFO", "VP Finance", "Compliance Investigations Manager", "Sr Software Engineer – Accounting Automation and AI"],
+      "opening_line": "You have a newly formed team applying AI to accounting and finance processes — that's exactly where AI governance and audit trails become a compliance requirement."
+    },
+    {
+      "rank": 5,
+      "focus_area": "Cloud Observability",
+      "priority": "High",
+      "title": "Cloud Cost Optimization / FinOps – Azure Multi-Cloud",
+      "summary": "Cloud Architect role explicitly owns cost optimization across multi-cloud Azure + GCP environment. Dynatrace Cloud Platform Operations for Azure (Preview) automates tag-driven cost allocation and optimization.",
+      "key_roles_to_engage": ["Cloud Architect – Platform Architecture (filling now)", "VP Engineering", "CFO"],
+      "opening_line": "Your Cloud Architect job description specifically calls out cost optimization — with multi-region, multi-cloud workloads, that's a full-time challenge without real-time visibility."
+    }
+  ],
+
+  "watch_list": [
+    {
+      "signal": "New job posting for Observability Engineer or Platform Engineer – Observability",
+      "meaning": "EFK stack pain is acute; move to urgent outreach with targeted demo offer"
+    },
+    {
+      "signal": "AI Platform Architect or Cloud Architect hire announced on LinkedIn",
+      "meaning": "30–60 day window to engage before tooling decisions are made"
+    },
+    {
+      "signal": "Cybersecurity incident, breach report, or PCI-DSS audit announcement",
+      "meaning": "Direct opening for Grail + Investigations app compliance log story"
+    }
+  ],
+
+  "sec_risk_language": [
+    "Significant cybersecurity threats, including intrusions into, compromises of or disruptions in the information technology systems of the Company or its third party service providers, could adversely affect the Company's financial condition and results of operations."
+  ],
+
+  "sources_used": [
+    "https://www.sec.gov/Archives/edgar/data/0000081061/000008106126000060/ck0000081061-20260328.htm",
+    "https://jobs.publix.com/job-opening/cloud-architect-platform-architecture/",
+    "https://jobs.publix.com/job-opening/solution-architect-it-modernization-and-ai/",
+    "https://jobs.publix.com/job-opening/sr-devops-engineer-enterprise-services/",
+    "https://jobs.publix.com/job-opening/sr-kubernetes-engineer-2/",
+    "https://jobs.publix.com/job-opening/ai-platform-architect/",
+    "https://jobs.publix.com/department/publix-technology/",
+    "https://www.dynatrace.com/news/blog/dynatrace-release-radar-2026/",
+    "https://www.dynatrace.com/news/press-release/2026-gigaom-radar-kubernetes-observability/",
+    "https://perishablenews.com/retailfoodservice/publix-expanding-its-downtown-lakeland-technology-footprint/"
+  ]
+}

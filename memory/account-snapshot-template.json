@@ -1,0 +1,72 @@
+{
+  "account": "",
+  "hq": "",
+  "analysis_date": "",
+  "analyst": "",
+  "dynatrace_customer": false,
+
+  "company_profile": {
+    "employees": "",
+    "tech_team_size": "",
+    "cloud_primary": "",
+    "cloud_secondary": [],
+    "data_centers": [],
+    "compliance_obligations": [],
+    "sec_filing": "",
+    "sec_cik": ""
+  },
+
+  "observability_stack": {
+    "metrics": [],
+    "logs": [],
+    "dashboards": [],
+    "cloud_native": [],
+    "cicd": [],
+    "iac": [],
+    "source": ""
+  },
+
+  "active_job_postings": [
+    {
+      "title": "",
+      "posted": "",
+      "location": "",
+      "status": "open",
+      "focus_area": "",
+      "key_signal": ""
+    }
+  ],
+
+  "named_contacts": [
+    {
+      "name": "",
+      "title": "",
+      "source": "",
+      "focus_area": "",
+      "notes": ""
+    }
+  ],
+
+  "top_5_opportunities": [
+    {
+      "rank": 1,
+      "focus_area": "",
+      "priority": "",
+      "title": "",
+      "summary": "",
+      "key_roles_to_engage": [],
+      "opening_line": ""
+    }
+  ],
+
+  "watch_list": [
+    {
+      "signal": "",
+      "meaning": ""
+    }
+  ],
+
+  "sec_risk_language": [],
+
+  "sources_used": []
+}
